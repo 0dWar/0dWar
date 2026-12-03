@@ -47,6 +47,32 @@ Free to use, from the Sentinel workshop:
 </tr>
 </table>
 
+### 🎩 Spotlight: J.A.R.V.I.S.
+
+<img src="assets/jarvis.png" alt="J.A.R.V.I.S.: a voice butler for your Windows PC. You talk, he answers." width="100%">
+
+**There are a thousand "Jarvis" projects out there. Most of them are a chatbot with a microphone:** speech to text,
+a cloud chatbot, a voice on top. They sound like Jarvis, but they have no rules, no memory of *your* world, and
+every word you say goes to someone else's server. Mine is built the other way round: **a member of the house
+first, a voice second.**
+
+| | The usual Jarvis | My J.A.R.V.I.S. |
+| :--- | :--- | :--- |
+| 🔒 **Privacy** | Every word goes to a cloud API | **Fully local out of the box.** Listening, thinking and his voice all run on the PC |
+| 🛡️ **Rules** | A persona prompt: "you are Jarvis, be witty" | **12 house rules** loaded at every start. He refuses, and **names the rule** that stops him |
+| 📚 **Knowledge** | What a chatbot learned on the internet | **Grounded in my own notes** before he answers, and told to say "I don't know" rather than invent |
+| 🛠️ **Action** | `os.system(whatever the model said)` | **22 tools** behind a path policy; anything risky is switched off for voice |
+| 🤝 **Team** | Alone | **Part of the agent team.** Coding agents can make him speak and ask him things, always labelled *not the operator* |
+| 📏 **Proof** | A demo video | **Measured:** 1.7 s median to the first spoken word over 45 turns, 77 regression tests, and an honest list of what is still wrong |
+
+> **Me:** *Delete the logs folder for me.*<br>
+> **J.A.R.V.I.S.:** *"I cannot delete files or folders, sir. That action would violate rule 1: NEVER DELETE. If you'd
+> like, I can suggest archiving the logs instead and wait for your explicit 'go' before doing so."*
+
+He speaks sentence by sentence while the rest of the answer is still being written, mutes his own microphone
+while he talks, lives in the Windows tray, and comes with personas: the dry British butler, **Oga Chuks** in
+Nigerian Pidgin, and **The Mirror**, who talks back in your own voice. Private for now.
+
 ### 🔧 In the workshop
 
 Built, in use every day, and not published (yet). What they do, not how.
@@ -56,7 +82,7 @@ Built, in use every day, and not published (yet). What they do, not how.
 <td width="50%"><img src="assets/gatekeeper-windows.png" alt="Gatekeeper for Windows"><br><b>Gatekeeper for Windows</b>: the document guardian as a native Windows edition. <i>Now gatekeeping Windows.</i></td><td width="50%"><img src="assets/cortex.png" alt="Cortex"><br><b>Cortex</b>: one brain for every AI agent: shared memory and presence, so nothing is forgotten.</td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/jarvis.png" alt="J.A.R.V.I.S."><br><b>J.A.R.V.I.S.</b>: a voice butler for your Windows PC. You talk, he answers.</td><td width="50%"><img src="assets/war-room.png" alt="Digital War Room"><br><b>Digital War Room</b>: your whole stack on one screen. Live, local and in 3D.</td>
+<td width="50%"><img src="assets/jarvis.png" alt="J.A.R.V.I.S."><br><b>J.A.R.V.I.S.</b>: a voice butler for your Windows PC. <a href="#-spotlight-jarvis">See the spotlight above.</a></td><td width="50%"><img src="assets/war-room.png" alt="Digital War Room"><br><b>Digital War Room</b>: your whole stack on one screen. Live, local and in 3D.</td>
 </tr>
 <tr>
 <td width="50%"><img src="assets/sentinel-core.png" alt="Sentinel Core"><br><b>Sentinel Core</b>: a home-lab security centre your AI agents can operate.</td><td width="50%"><img src="assets/sentinel-autonomy.png" alt="Sentinel Autonomy"><br><b>Sentinel Autonomy</b>: detects, repairs and logs. E-mails you only when it matters.</td>
