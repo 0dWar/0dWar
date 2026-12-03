@@ -140,7 +140,7 @@ exactly what it may touch, and nothing more. Research toy, but it boots.
 
 <a href="https://github.com/0dWar/DMQ-Server-files"><img src="https://raw.githubusercontent.com/0dWar/DMQ-Server-files/master/assets/banner.svg" alt="DMQ Server Files: Quake, Deathmatch Classic, DMQ" width="100%"></a>
 
-Twenty years ago I went by Billy and hoarded every Quake deathmatch map I could find.
+Back in 1996, thirty years ago, I went by Billy and hoarded every Quake deathmatch map I could find.
 Billy was right: [the archive](https://github.com/0dWar/DMQ-Server-files) is now 10 758 maps,
 and much of it exists nowhere else.
 
