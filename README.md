@@ -32,7 +32,7 @@ switched off. **→ [sentinelai.no](https://sentinelai.no)**
 <a href="https://github.com/sentinelarmory"><img src="https://raw.githubusercontent.com/sentinelarmory/.github/main/profile/assets/org_banner.png" alt="Sentinel: small, sharp tools that keep a home rig in line" width="100%"></a>
 
 Small, sharp tools that keep a home rig in line, and the company products built on them.
-**[All of Sentinel](https://github.com/sentinelarmory)** · **[the long version, with evidence for every number](https://github.com/odwar420/sentinel-showcase)**
+**[All of Sentinel](https://github.com/sentinelarmory)** · **[the long version, with evidence for every number](https://github.com/0dWar/sentinel-showcase)**
 
 Free to use, from the Sentinel workshop:
 
@@ -108,21 +108,21 @@ one command that sets up the whole *arr stack. Browse, pick the exact release, w
 
 ### 🎮 UE5-AFP
 
-<a href="https://github.com/odwar420/sentinel-showcase"><img src="https://raw.githubusercontent.com/odwar420/sentinel-showcase/main/evidence/media/ue5afp-in-engine.gif" alt="UE5-AFP content in the Unreal Engine editor" width="100%"></a>
+<a href="https://github.com/0dWar/sentinel-showcase"><img src="https://raw.githubusercontent.com/0dWar/sentinel-showcase/main/evidence/media/ue5afp-in-engine.gif" alt="UE5-AFP content in the Unreal Engine editor" width="100%"></a>
 
 **From a written idea to a playable Unreal Engine game.** Rust modules, native Windows, local AI.
 Private while it grows up.
 
 ### 📺 YTLSBAT
 
-<a href="https://github.com/odwar420/YTLSBAT"><img src="https://raw.githubusercontent.com/odwar420/YTLSBAT/main/media/ytlsbat-banner-v2.png" alt="YTLSBAT: was that livestream chat people, or scripts?" width="100%"></a>
+<a href="https://github.com/0dWar/YTLSBAT"><img src="https://raw.githubusercontent.com/0dWar/YTLSBAT/main/media/ytlsbat-banner-v2.png" alt="YTLSBAT: was that livestream chat people, or scripts?" width="100%"></a>
 
 **Was that livestream chat people, or scripts?** Reads a stream's viewer count and its chat, and tells you how
 many of those viewers actually took part. Runs on your own PC, no login, no API key.
 
 ### 🔑 AXIOM
 
-<a href="https://github.com/odwar420/axiom-public"><img src="https://raw.githubusercontent.com/odwar420/axiom-public/master/media/axiom-boot-screenshot.png" alt="AXIOM booting on RISC-V" width="100%"></a>
+<a href="https://github.com/0dWar/axiom-public"><img src="https://raw.githubusercontent.com/0dWar/axiom-public/master/media/axiom-boot-screenshot.png" alt="AXIOM booting on RISC-V" width="100%"></a>
 
 **A tiny capability-secured OS for RISC-V**, built milestone by milestone. Every piece of code holds a key to
 exactly what it may touch, and nothing more. Research toy, but it boots.
@@ -138,10 +138,10 @@ exactly what it may touch, and nothing more. Research toy, but it boots.
 
 ## Off the clock
 
-<a href="https://github.com/odwar420/DMQ-Server-files"><img src="https://raw.githubusercontent.com/odwar420/DMQ-Server-files/master/assets/banner.svg" alt="DMQ Server Files: Quake, Deathmatch Classic, DMQ" width="100%"></a>
+<a href="https://github.com/0dWar/DMQ-Server-files"><img src="https://raw.githubusercontent.com/0dWar/DMQ-Server-files/master/assets/banner.svg" alt="DMQ Server Files: Quake, Deathmatch Classic, DMQ" width="100%"></a>
 
 Twenty years ago I went by Billy and hoarded every Quake deathmatch map I could find.
-Billy was right: [the archive](https://github.com/odwar420/DMQ-Server-files) is now 10 758 maps,
+Billy was right: [the archive](https://github.com/0dWar/DMQ-Server-files) is now 10 758 maps,
 and much of it exists nowhere else.
 
 These days: a 49" monitor that refuses to wake up, and too many RGB controllers.
