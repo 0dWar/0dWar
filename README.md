@@ -3,8 +3,8 @@
 </p>
 
 I build the tools I wish existed, then make them survive real hardware.
-Most of it is about keeping a home machine and the AI agents on it in line:
-security, memory, and fixing things that the vendor never will.
+Most of it is about keeping machines and the AI agents on them in line:
+security, memory, and the fixes vendors never ship.
 
 **Rule of the house:** if it is not measured, it does not work yet.
 
@@ -29,9 +29,9 @@ switched off. **→ [sentinelai.no](https://sentinelai.no)**
 
 ### 🛡️ Sentinel
 
-<a href="https://github.com/sentinelarmory"><img src="https://raw.githubusercontent.com/sentinelarmory/.github/main/profile/assets/org_banner.png" alt="Sentinel: small, sharp tools that keep a home rig in line" width="100%"></a>
+<a href="https://github.com/sentinelarmory"><img src="https://raw.githubusercontent.com/sentinelarmory/.github/main/profile/assets/org_banner.png" alt="Sentinel Armory: local-first tools, measured before they ship" width="100%"></a>
 
-Small, sharp tools that keep a home rig in line, and the company products built on them.
+Local-first tools, measured before they ship, and the company products built on them.
 **[All of Sentinel](https://github.com/sentinelarmory)** · **[the long version, with evidence for every number](https://github.com/0dWar/sentinel-showcase)**
 
 Free to use, from the Sentinel workshop:
@@ -43,7 +43,7 @@ Free to use, from the Sentinel workshop:
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/sentinelarmory/sentinel-warden"><img src="https://raw.githubusercontent.com/sentinelarmory/.github/main/profile/assets/sync.gif" alt="Sentinel Warden"></a><br><b>Sentinel Warden</b>: every light on your desk under Corsair iCUE, ASUS Aura and Logitech included.</td>
-<td width="50%"><a href="https://github.com/sentinelarmory/greenhorn"><img src="https://raw.githubusercontent.com/sentinelarmory/greenhorn/main/docs/greenhorn.gif" alt="Sentinel Greenhorn"></a><br><b>Sentinel Greenhorn</b>: the WSL installer for dummies. One <code>.bat</code> file, with fireworks.</td>
+<td width="50%"><a href="https://github.com/sentinelarmory/greenhorn"><img src="https://raw.githubusercontent.com/sentinelarmory/greenhorn/main/docs/greenhorn.gif" alt="Sentinel Greenhorn"></a><br><b>Sentinel Greenhorn</b>: the WSL installer for greenhorns. One <code>.bat</code> file, with fireworks.</td>
 </tr>
 </table>
 
@@ -73,9 +73,10 @@ He speaks sentence by sentence while the rest of the answer is still being writt
 while he talks, lives in the Windows tray, and comes with personas: the dry British butler, **Oga Chuks** in
 Nigerian Pidgin, and **The Mirror**, who talks back in your own voice. Private for now.
 
-### 🔧 In the workshop
+### 🔧 Built and in use
 
-Built, in use every day, and not published (yet). What they do, not how.
+Built and in use, not published (yet). What they do, not how.
+My working hours now go into Sentinel Gatekeeper.
 
 <table>
 <tr>
@@ -101,8 +102,8 @@ Plus **Beacon**, ambient RGB status lights for AI coding agents.
 
 <p align="center"><a href="https://github.com/tortugarr/tortugarr"><img src="https://raw.githubusercontent.com/tortugarr/tortugarr/main/docs/images/screensaver-sign.webp" alt="Tortugarr" width="420"></a></p>
 
-**Every pirate needs a harbor.** A streaming service you own: an Android TV and phone app for Jellyfin, plus
-one command that sets up the whole *arr stack. Browse, pick the exact release, watch. From the couch.
+**A streaming service you own.** An Android TV and phone app for Jellyfin, plus one command that sets up
+the whole media server. Browse, pick, watch. From the couch. *Every pirate needs a harbor.* 🏴‍☠️
 
 <a href="https://github.com/tortugarr/tortugarr"><img src="https://raw.githubusercontent.com/tortugarr/tortugarr/main/docs/media/tv-browse.gif" alt="Browsing Tortugarr on a TV" width="100%"></a>
 
