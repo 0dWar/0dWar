@@ -47,6 +47,30 @@ Free to use, from the Sentinel workshop:
 </tr>
 </table>
 
+### 🔧 In the workshop
+
+Built, in use every day, and not published (yet). What they do, not how.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/gatekeeper-windows.png" alt="Gatekeeper for Windows"><br><b>Gatekeeper for Windows</b>: the document guardian as a native Windows edition. <i>Now gatekeeping Windows.</i></td><td width="50%"><img src="assets/cortex.png" alt="Cortex"><br><b>Cortex</b>: one brain for every AI agent: shared memory and presence, so nothing is forgotten.</td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/jarvis.png" alt="J.A.R.V.I.S."><br><b>J.A.R.V.I.S.</b>: a voice butler for your Windows PC. You talk, he answers.</td><td width="50%"><img src="assets/war-room.png" alt="Digital War Room"><br><b>Digital War Room</b>: your whole stack on one screen. Live, local and in 3D.</td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/sentinel-core.png" alt="Sentinel Core"><br><b>Sentinel Core</b>: a home-lab security centre your AI agents can operate.</td><td width="50%"><img src="assets/sentinel-autonomy.png" alt="Sentinel Autonomy"><br><b>Sentinel Autonomy</b>: detects, repairs and logs. E-mails you only when it matters.</td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/bastion.png" alt="Sentinel Bastion"><br><b>Sentinel Bastion</b>: your own WireGuard VPN, run from a Windows desktop. In daily use.</td><td width="50%"><img src="assets/harness.png" alt="Harness"><br><b>Harness</b>: a seat belt for AI coding agents: honest, careful, on your rules.</td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/mcp-fleet.png" alt="MCP Fleet"><br><b>MCP Fleet</b>: the tool belt for your AI agents. Local, private, one machine.</td><td width="50%"><img src="assets/kasm-kit.png" alt="Kasm Kit"><br><b>Kasm Kit</b>: AI workspaces in one command, and agent time you earn.</td>
+</tr>
+</table>
+
+Plus **Beacon**, ambient RGB status lights for AI coding agents.
+
 ### 🏴‍☠️ Tortugarr
 
 <p align="center"><a href="https://github.com/tortugarr/tortugarr"><img src="https://raw.githubusercontent.com/tortugarr/tortugarr/main/docs/images/screensaver-sign.webp" alt="Tortugarr" width="420"></a></p>
